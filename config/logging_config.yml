@@ -1,0 +1,20 @@
+# A clean and simplified configuration file for the logging system.
+
+MQTT:
+  HOST: '127.0.0.1'
+  PORT: 1883
+  USERNAME: null
+  PASSWORD: null
+  CLIENT_ID: 'logging-client-1'
+  TOPIC: 'iot/logs'
+
+TIMESCALE:
+  DB_HOST: '127.0.0.1'
+  DB_NAME: 'logging_db'
+  DB_USER: 'postgres'
+  DB_PASS: 'password'
+  TABLE_NAME: 'logs'
+
+LOGGING_SETTINGS:
+  # The interval in seconds between log messages
+  LOG_INTERVAL: 1
